@@ -54,7 +54,7 @@ def load_data(df):
 
 def run_pipeline():
     try:
-        logging.info("Pipeline started.")
+        logging.info("*******Pipeline starte*******")
         
         engine = get_engine()
         df = extract_data(engine)
