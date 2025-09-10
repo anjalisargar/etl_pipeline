@@ -1,0 +1,318 @@
+2025-09-06 14:48:03,600 - INFO - Pipeline started.
+2025-09-06 14:48:03,721 - INFO - Data extracted from emp_data table.
+2025-09-06 14:48:03,722 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:48:03,726 - INFO - Data saved to active_data/emp_data_clean_20250906_144803.csv
+2025-09-06 14:48:03,727 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:48:15,318 - INFO - Pipeline started.
+2025-09-06 14:48:15,435 - INFO - Data extracted from emp_data table.
+2025-09-06 14:48:15,436 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:48:15,441 - INFO - Data saved to active_data/emp_data_clean_20250906_144815.csv
+2025-09-06 14:48:15,441 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:48:31,673 - INFO - Pipeline started.
+2025-09-06 14:48:31,788 - INFO - Data extracted from emp_data table.
+2025-09-06 14:48:31,789 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:48:31,793 - INFO - Data saved to active_data/emp_data_clean_20250906_144831.csv
+2025-09-06 14:48:31,794 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:50:18,145 - INFO - Pipeline started.
+2025-09-06 14:50:18,263 - INFO - Data extracted from emp_data table.
+2025-09-06 14:50:18,264 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:50:18,269 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:50:18,269 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:50:32,127 - INFO - Pipeline started.
+2025-09-06 14:50:32,280 - INFO - Data extracted from emp_data table.
+2025-09-06 14:50:32,281 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:50:32,282 - INFO - Archived old file to archive_data/emp_data_clean_20250906_145032.csv
+2025-09-06 14:50:32,287 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:50:32,288 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:50:57,336 - INFO - Pipeline started.
+2025-09-06 14:50:57,518 - INFO - Data extracted from emp_data table.
+2025-09-06 14:50:57,519 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:50:57,526 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:50:57,526 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:51:02,396 - INFO - Pipeline started.
+2025-09-06 14:51:02,518 - INFO - Data extracted from emp_data table.
+2025-09-06 14:51:02,519 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:51:02,520 - INFO - Archived old file to archive_data/emp_data_clean_20250906_145102.csv
+2025-09-06 14:51:02,525 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:51:02,525 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:51:56,731 - INFO - Pipeline started.
+2025-09-06 14:51:56,843 - INFO - Data extracted from emp_data table.
+2025-09-06 14:51:56,844 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:51:56,848 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:51:56,849 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:52:04,784 - INFO - Pipeline started.
+2025-09-06 14:52:04,900 - INFO - Data extracted from emp_data table.
+2025-09-06 14:52:04,901 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:52:04,901 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_06_14_52.csv
+2025-09-06 14:52:04,907 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:52:04,908 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:52:21,116 - INFO - Pipeline started.
+2025-09-06 14:52:21,229 - INFO - Data extracted from emp_data table.
+2025-09-06 14:52:21,230 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:52:21,234 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_06_14_52.csv
+2025-09-06 14:52:21,240 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:52:21,240 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:52:32,980 - INFO - Pipeline started.
+2025-09-06 14:52:33,103 - INFO - Data extracted from emp_data table.
+2025-09-06 14:52:33,104 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:52:33,106 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_06_14_52.csv
+2025-09-06 14:52:33,111 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:52:33,112 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:55:25,033 - INFO - Pipeline started.
+2025-09-06 14:55:25,154 - INFO - Data extracted from emp_data table.
+2025-09-06 14:55:25,155 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:55:25,155 - INFO - Archived old file to archive_data/emp_data_clean_20250906_145525.csv
+2025-09-06 14:55:25,161 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:55:25,161 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:58:27,944 - INFO - Pipeline started.
+2025-09-06 14:58:28,059 - INFO - Data extracted from emp_data table.
+2025-09-06 14:58:28,060 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:58:28,061 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_06_14_58_.csv
+2025-09-06 14:58:28,066 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:58:28,067 - INFO - Pipeline completed successfully \u2705
+2025-09-06 14:58:44,051 - INFO - Pipeline started.
+2025-09-06 14:58:44,179 - INFO - Data extracted from emp_data table.
+2025-09-06 14:58:44,180 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 14:58:44,181 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_06_14_58_181010.csv
+2025-09-06 14:58:44,186 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 14:58:44,186 - INFO - Pipeline completed successfully \u2705
+2025-09-06 15:47:05,464 - INFO - Pipeline started.
+2025-09-06 15:47:05,593 - INFO - Data extracted from emp_data table.
+2025-09-06 15:47:05,594 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 15:47:05,599 - INFO - New active file saved to active_data/emp_data_clean_{timestamp}.csv
+2025-09-06 15:47:05,599 - INFO - Pipeline completed successfully \u2705
+2025-09-06 15:47:41,222 - INFO - Pipeline started.
+2025-09-06 15:47:41,341 - INFO - Data extracted from emp_data table.
+2025-09-06 15:47:41,342 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 15:47:41,342 - ERROR - Pipeline failed \u274c - cannot access local variable 'timestamp' where it is not associated with a value
+2025-09-06 15:48:01,300 - INFO - Pipeline started.
+2025-09-06 15:48:01,421 - INFO - Data extracted from emp_data table.
+2025-09-06 15:48:01,423 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 15:48:01,423 - ERROR - Pipeline failed \u274c - cannot access local variable 'timestamp' where it is not associated with a value
+2025-09-06 15:48:31,375 - INFO - Pipeline started.
+2025-09-06 15:48:31,492 - INFO - Data extracted from emp_data table.
+2025-09-06 15:48:31,493 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 15:48:31,497 - INFO - New active file saved to active_data/emp_data_clean_.csv
+2025-09-06 15:48:31,498 - INFO - Pipeline completed successfully \u2705
+2025-09-06 15:50:44,509 - INFO - Pipeline started.
+2025-09-06 15:50:44,623 - INFO - Data extracted from emp_data table.
+2025-09-06 15:50:44,625 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 15:50:44,625 - ERROR - Pipeline failed \u274c - cannot access local variable 'timestamp' where it is not associated with a value
+2025-09-06 15:50:58,678 - INFO - Pipeline started.
+2025-09-06 15:50:58,797 - INFO - Data extracted from emp_data table.
+2025-09-06 15:50:58,799 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 15:50:58,803 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 15:50:58,804 - INFO - Pipeline completed successfully \u2705
+2025-09-06 15:51:31,165 - INFO - Pipeline started.
+2025-09-06 15:51:31,280 - INFO - Data extracted from emp_data table.
+2025-09-06 15:51:31,281 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 15:51:31,286 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 15:51:31,286 - INFO - Pipeline completed successfully \u2705
+2025-09-06 15:51:38,804 - INFO - Pipeline started.
+2025-09-06 15:51:38,917 - INFO - Data extracted from emp_data table.
+2025-09-06 15:51:38,918 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 15:51:38,919 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_06_15_51_.csv
+2025-09-06 15:51:38,924 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 15:51:38,924 - INFO - Pipeline completed successfully \u2705
+2025-09-06 15:51:50,082 - INFO - Pipeline started.
+2025-09-06 15:51:50,196 - INFO - Data extracted from emp_data table.
+2025-09-06 15:51:50,197 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 15:51:50,198 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_06_15_51_198169.csv
+2025-09-06 15:51:50,203 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 15:51:50,204 - INFO - Pipeline completed successfully \u2705
+2025-09-06 20:00:02,179 - INFO - Pipeline started.
+2025-09-06 20:00:02,489 - INFO - Data extracted from emp_data table.
+2025-09-06 20:00:02,501 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 20:00:02,503 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_06_20_00_.csv
+2025-09-06 20:00:02,511 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 20:00:02,511 - INFO - Pipeline completed successfully \u2705
+2025-09-06 20:00:28,936 - INFO - Pipeline started.
+2025-09-06 20:00:29,071 - INFO - Data extracted from emp_data table.
+2025-09-06 20:00:29,073 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 20:00:29,074 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_06_20_00_073798.csv
+2025-09-06 20:00:29,079 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-06 20:00:29,079 - INFO - Pipeline completed successfully \u2705
+2025-09-06 20:02:36,030 - INFO - Pipeline started.
+2025-09-06 20:02:36,156 - INFO - Data extracted from emp_data table.
+2025-09-06 20:02:36,157 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 20:02:36,158 - ERROR - Pipeline failed \u274c - cannot access local variable 'timestamp' where it is not associated with a value
+2025-09-06 20:03:37,950 - INFO - Pipeline started.
+2025-09-06 20:03:38,080 - INFO - Data extracted from emp_data table.
+2025-09-06 20:03:38,081 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 20:03:38,086 - INFO - New active file saved to active_data/emp_data_clean2025_09_06_20_03_.csv
+2025-09-06 20:03:38,087 - INFO - Pipeline completed successfully \u2705
+2025-09-06 20:04:17,019 - INFO - Pipeline started.
+2025-09-06 20:04:17,144 - INFO - Data extracted from emp_data table.
+2025-09-06 20:04:17,146 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 20:04:17,150 - INFO - New active file saved to active_data/emp_data_clean2025_09_06_20_04_.csv
+2025-09-06 20:04:17,151 - INFO - Pipeline completed successfully \u2705
+2025-09-06 20:04:20,356 - INFO - Pipeline started.
+2025-09-06 20:04:20,482 - INFO - Data extracted from emp_data table.
+2025-09-06 20:04:20,483 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-06 20:04:20,484 - INFO - Archived old file to archive_data/emp_data_clean_.csv
+2025-09-06 20:04:20,490 - INFO - New active file saved to active_data/emp_data_clean2025_09_06_20_04_.csv
+2025-09-06 20:04:20,490 - INFO - Pipeline completed successfully \u2705
+2025-09-07 17:53:27,359 - INFO - Pipeline started.
+2025-09-07 17:53:27,611 - INFO - Data extracted from emp_data table.
+2025-09-07 17:53:27,622 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 17:53:27,629 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_17_53_.csv
+2025-09-07 17:53:27,630 - INFO - Pipeline completed successfully \u2705
+2025-09-07 17:53:56,731 - INFO - Pipeline started.
+2025-09-07 17:53:56,862 - INFO - Data extracted from emp_data table.
+2025-09-07 17:53:56,863 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:25:45,807 - INFO - Pipeline started.
+2025-09-07 18:25:46,077 - INFO - Data extracted from emp_data table.
+2025-09-07 18:25:46,078 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:25:46,083 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_25_.csv
+2025-09-07 18:25:46,085 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:25:54,550 - INFO - Pipeline started.
+2025-09-07 18:25:54,688 - INFO - Data extracted from emp_data table.
+2025-09-07 18:25:54,689 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:27:50,460 - INFO - Pipeline started.
+2025-09-07 18:27:50,599 - INFO - Data extracted from emp_data table.
+2025-09-07 18:27:50,600 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:27:50,605 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_27_.csv
+2025-09-07 18:27:50,606 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:27:58,573 - INFO - Pipeline started.
+2025-09-07 18:27:58,704 - INFO - Data extracted from emp_data table.
+2025-09-07 18:27:58,705 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:28:54,079 - INFO - Pipeline started.
+2025-09-07 18:28:54,191 - INFO - Data extracted from emp_data table.
+2025-09-07 18:28:54,192 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:28:54,196 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_28_.csv
+2025-09-07 18:28:54,196 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:28:59,800 - INFO - Pipeline started.
+2025-09-07 18:28:59,912 - INFO - Data extracted from emp_data table.
+2025-09-07 18:28:59,913 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:28:59,914 - INFO - Archived old file to archive_data/emp_data_clean_.csv
+2025-09-07 18:28:59,919 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_28_.csv
+2025-09-07 18:28:59,919 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:29:16,228 - INFO - Pipeline started.
+2025-09-07 18:29:16,341 - INFO - Data extracted from emp_data table.
+2025-09-07 18:29:16,342 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:29:16,346 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_29_.csv
+2025-09-07 18:29:16,347 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:29:25,748 - INFO - Pipeline started.
+2025-09-07 18:29:25,862 - INFO - Data extracted from emp_data table.
+2025-09-07 18:29:25,863 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:29:55,739 - INFO - Archived old file to archive_data/emp_data_clean_.csv
+2025-09-07 18:29:55,757 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_29_.csv
+2025-09-07 18:29:55,762 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:31:40,755 - INFO - Pipeline started.
+2025-09-07 18:31:40,965 - INFO - Data extracted from emp_data table.
+2025-09-07 18:31:40,966 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:31:40,971 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_31_.csv
+2025-09-07 18:31:40,971 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:31:46,934 - INFO - Pipeline started.
+2025-09-07 18:31:47,048 - INFO - Data extracted from emp_data table.
+2025-09-07 18:31:47,049 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:31:47,050 - INFO - Archived old file to archive_data/emp_data_clean_.csv
+2025-09-07 18:31:47,054 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_31_.csv
+2025-09-07 18:31:47,054 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:31:54,026 - INFO - Pipeline started.
+2025-09-07 18:31:54,137 - INFO - Data extracted from emp_data table.
+2025-09-07 18:31:54,138 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:33:35,944 - INFO - Pipeline started.
+2025-09-07 18:33:36,064 - INFO - Data extracted from emp_data table.
+2025-09-07 18:33:36,065 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:33:36,069 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_33_.csv
+2025-09-07 18:33:36,069 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:33:44,583 - INFO - Pipeline started.
+2025-09-07 18:33:44,689 - INFO - Data extracted from emp_data table.
+2025-09-07 18:33:44,690 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:34:27,732 - INFO - Pipeline started.
+2025-09-07 18:34:27,864 - INFO - Data extracted from emp_data table.
+2025-09-07 18:34:27,865 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:34:27,870 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-07 18:34:27,870 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:34:34,550 - INFO - Pipeline started.
+2025-09-07 18:34:34,670 - INFO - Data extracted from emp_data table.
+2025-09-07 18:34:34,672 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:34:48,636 - INFO - Archived old file to archive_data/emp_data_clean_.csv
+2025-09-07 18:34:48,640 - INFO - Archived old file to archive_data/emp_data_clean_.csv
+2025-09-07 18:34:48,646 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-07 18:34:48,646 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:34:48,647 - INFO - New active file saved to active_data/emp_data_clean2025_09_07_18_33_.csv
+2025-09-07 18:34:48,650 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:35:23,097 - INFO - Pipeline started.
+2025-09-07 18:35:23,204 - INFO - Data extracted from emp_data table.
+2025-09-07 18:35:23,205 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:35:23,209 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-07 18:35:23,210 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:35:36,739 - INFO - Pipeline started.
+2025-09-07 18:35:36,848 - INFO - Data extracted from emp_data table.
+2025-09-07 18:35:36,849 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-07 18:35:36,850 - INFO - Archived old file to archive_data/emp_data_clean_.csv
+2025-09-07 18:35:36,854 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-07 18:35:36,855 - INFO - Pipeline completed successfully \u2705
+2025-09-07 18:35:44,127 - INFO - Pipeline started.
+2025-09-07 18:35:44,238 - INFO - Data extracted from emp_data table.
+2025-09-07 18:35:44,239 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-08 19:15:19,534 - INFO - Pipeline started.
+2025-09-08 19:15:19,798 - INFO - Data extracted from emp_data table.
+2025-09-08 19:15:19,800 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-08 19:16:13,729 - INFO - Pipeline started.
+2025-09-08 19:16:13,862 - INFO - Data extracted from emp_data table.
+2025-09-08 19:16:13,863 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-08 19:16:13,865 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_08_19_16_.csv
+2025-09-08 19:16:13,874 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-08 19:16:13,874 - INFO - Pipeline completed successfully \u2705
+2025-09-08 19:16:24,017 - INFO - Pipeline started.
+2025-09-08 19:16:24,170 - INFO - Data extracted from emp_data table.
+2025-09-08 19:16:24,171 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-08 19:16:24,172 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_08_19_16_172333.csv
+2025-09-08 19:16:24,182 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-08 19:16:24,185 - INFO - Pipeline completed successfully \u2705
+2025-09-08 19:17:30,421 - INFO - Pipeline started.
+2025-09-08 19:17:30,603 - INFO - Data extracted from emp_data table.
+2025-09-08 19:17:30,605 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-08 19:17:30,606 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_08_19_17_.csv
+2025-09-08 19:17:30,614 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-08 19:17:30,615 - INFO - Pipeline completed successfully \u2705
+2025-09-09 21:22:42,568 - INFO - Pipeline started.
+2025-09-09 21:22:42,722 - INFO - Data extracted from emp_data table.
+2025-09-09 21:22:42,723 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-09 21:22:42,724 - INFO - Archived old file to archive_data/emp_data_clean_2025_09_09_21_22_.csv
+2025-09-09 21:22:42,731 - INFO - New active file saved to active_data/emp_data_clean.csv
+2025-09-09 21:22:42,731 - INFO - Pipeline completed successfully \u2705
+2025-09-09 21:25:26,874 - INFO - Pipeline started.
+2025-09-09 21:25:26,995 - INFO - Data extracted from emp_data table.
+2025-09-09 21:25:26,996 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-09 21:25:26,997 - INFO - Archived old file to archive_data\emp_data_clean.csv
+2025-09-09 21:25:27,002 - INFO - New active file saved to active_data/emp_data_clean_2025_09_09_21_25.csv
+2025-09-09 21:25:27,003 - INFO - Pipeline completed successfully \u2705
+2025-09-09 21:25:36,353 - INFO - Pipeline started.
+2025-09-09 21:25:36,476 - INFO - Data extracted from emp_data table.
+2025-09-09 21:25:36,477 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-09 21:25:36,478 - INFO - Archived old file to archive_data\emp_data_clean_2025_09_09_21_25.csv
+2025-09-09 21:25:36,483 - INFO - New active file saved to active_data/emp_data_clean_2025_09_09_21_25.csv
+2025-09-09 21:25:36,483 - INFO - Pipeline completed successfully \u2705
+2025-09-09 21:26:11,577 - INFO - Pipeline started.
+2025-09-09 21:26:11,715 - INFO - Data extracted from emp_data table.
+2025-09-09 21:26:11,717 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-09 21:26:11,717 - INFO - Archived old file to archive_data\emp_data_clean_2025_09_09_21_25.csv
+2025-09-09 21:26:11,725 - INFO - New active file saved to active_data/emp_data_clean_2025_09_09_21_26.csv
+2025-09-09 21:26:11,725 - INFO - Pipeline completed successfully \u2705
+2025-09-09 21:27:34,860 - INFO - Pipeline started.
+2025-09-09 21:27:34,985 - INFO - Data extracted from emp_data table.
+2025-09-09 21:27:34,986 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-09 21:27:34,987 - INFO - Archived old file to archive_data\emp_data_clean_2025_09_09_21_26.csv
+2025-09-09 21:27:34,993 - INFO - New active file saved to active_data/emp_data_clean_2025_09_09_21_27.csv
+2025-09-09 21:27:34,993 - INFO - Pipeline completed successfully \u2705
+2025-09-09 22:20:44,346 - INFO - Pipeline started.
+2025-09-09 22:20:44,476 - INFO - Data extracted from emp_data table.
+2025-09-09 22:20:44,477 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-09 22:20:44,483 - INFO - New active file saved to active_data/emp_data_clean_2025_09_09_22_20.csv
+2025-09-09 22:20:44,483 - INFO - Pipeline completed successfully \u2705
+2025-09-09 22:20:54,579 - INFO - Pipeline started.
+2025-09-09 22:20:54,709 - INFO - Data extracted from emp_data table.
+2025-09-09 22:20:54,710 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-09 22:20:54,711 - INFO - Archived old file to archive_data\emp_data_clean_2025_09_09_22_20.csv
+2025-09-09 22:20:54,716 - INFO - New active file saved to active_data/emp_data_clean_2025_09_09_22_20.csv
+2025-09-09 22:20:54,717 - INFO - Pipeline completed successfully \u2705
+2025-09-10 08:43:34,123 - INFO - Pipeline started.
+2025-09-10 08:43:34,568 - INFO - Data extracted from emp_data table.
+2025-09-10 08:43:34,578 - INFO - Data transformed (duplicates removed, columns cleaned).
+2025-09-10 08:43:34,583 - INFO - Archived old file to archive_data\emp_data_clean_2025_09_09_22_20.csv
+2025-09-10 08:43:34,591 - INFO - New active file saved to active_data/emp_data_clean_2025_09_10_08_43.csv
+2025-09-10 08:43:34,591 - INFO - Pipeline completed successfully \u2705
